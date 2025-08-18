@@ -1,4 +1,3 @@
----
 ## Sistema de Evaluación - Desarrollo de Soluciones en la Nube
 tags: [evaluación, notas, calificaciones, promedio, PP, PL, prácticas, laboratorios, examen, monografía, sustentación, desarrollo de soluciones en la nube, fórmula de nota]
 
